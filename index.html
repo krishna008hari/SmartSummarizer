@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartSummarizer AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SmartSummarizer AI</h1>
+        <p>Turn long text into simple summaries</p>
+    </header>
+
+    <main>
+        <section class="input-section">
+            <h2>Enter Your Text</h2>
+
+            <textarea
+                id="inputText"
+                placeholder="Paste your text here..."
+            ></textarea>
+
+            <p id="wordCount">Words: 0</p>
+
+            <button id="summarizeBtn">
+                Generate Summary
+            </button>
+        </section>
+
+        <section class="output-section">
+            <h2>Your Summary</h2>
+
+            <div id="summaryOutput">
+                Your summary will appear here.
+            </div>
+
+            <h2>Key Points</h2>
+
+            <div id="keyPoints">
+                Your key points will appear here.
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
